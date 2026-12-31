@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Fonte dos posts v2 — Billie Billie</title>
+<!-- Cada .post vira uma imagem 1080x1350 em instagram/posts-v2/ (id = nome do arquivo). -->
+<link rel="stylesheet" href="../site/fonts.css">
+<style>
+  :root { --y:#FEE33F; --yl:#FFF5B8; --p:#3F0941; --c:#FC4436; --cl:#FFDCD6; --l:#F3E8F3; }
+  body { margin:0; background:#bbb; display:flex; flex-wrap:wrap; gap:20px; padding:20px; font-family:"Montserrat"; }
+  .post { width:1080px; height:1350px; position:relative; overflow:hidden; color:var(--p); display:flex; flex-direction:column; padding:90px 96px; box-sizing:border-box; }
+  h1,h2 { font-family:"Rubik"; font-weight:800; letter-spacing:-0.035em; line-height:.98; margin:0; }
+  h1 { font-size:132px; } h2 { font-size:98px; }
+  p { margin:0; font-size:40px; line-height:1.32; font-weight:500; }
+  .kicker { display:inline-block; align-self:flex-start; background:var(--p); color:var(--y); font-weight:700; font-size:30px; padding:14px 28px; border-radius:999px; margin-bottom:40px; }
+  .handle { position:absolute; left:96px; right:96px; bottom:66px; display:flex; justify-content:space-between; font-weight:700; font-size:30px; }
+  .spark { position:absolute; width:110px; height:110px; background:var(--c); clip-path:path("M55 0C61 38 72 49 110 55 72 61 61 72 55 110 49 72 38 61 0 55 38 49 49 38 55 0Z"); }
+  .tilt { transform:rotate(-3deg); transform-origin:left bottom; }
+  .hero-mug { position:absolute; left:50%; bottom:90px; width:1040px; translate:-50% 0; filter:drop-shadow(0 30px 40px rgb(63 9 65 / .22)); }
+  .photo { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+  .band { position:absolute; left:0; right:0; bottom:0; padding:44px 96px 56px; background:var(--p); color:var(--y); font:800 54px/1.05 "Rubik"; letter-spacing:-.02em; display:flex; justify-content:space-between; align-items:flex-end; gap:30px; }
+  .band small { font:700 28px "Montserrat"; color:#fff; letter-spacing:0; white-space:nowrap; }
+  .crop { position:relative; aspect-ratio:1080/840; }
+  .crop img { position:absolute; width:111%; left:-5.5%; top:-26%; }
+  .grid10 { display:flex; flex-wrap:wrap; justify-content:center; gap:34px 26px; margin-top:64px; }
+  .grid10 .crop { width:calc((100% - 3 * 26px) / 4); }
+  .grid4 { display:grid; grid-template-columns:repeat(2,1fr); gap:40px 44px; margin-top:60px; }
+  .num { position:absolute; width:88px; height:88px; border-radius:50%; background:var(--p); color:var(--y); display:grid; place-items:center; font:800 52px "Rubik"; }
+  ol { list-style:none; counter-reset:s; padding:0; margin:80px 0 0; display:grid; gap:58px; }
+  ol li { counter-increment:s; display:grid; grid-template-columns:110px 1fr; gap:34px; align-items:center; font-size:50px; font-weight:600; line-height:1.2; }
+  ol li::before { content:counter(s); width:110px; height:110px; border-radius:50%; background:var(--p); color:var(--y); display:grid; place-items:center; font:800 58px "Rubik"; }
+  ol b { font-weight:800; }
+  .story { height:1920px; }
+  .pill-big { display:block; text-align:center; background:var(--p); color:var(--y); font:800 64px "Rubik"; padding:34px 0; border-radius:999px; }
+  .vs-l { position:absolute; left:50%; translate:-50% 0; bottom:-30px; width:96px; height:96px; border-radius:50%; background:var(--c); color:#fff; display:grid; place-items:center; font:800 56px "Rubik"; }
+  .chips { display:flex; flex-wrap:wrap; gap:18px; margin-top:60px; }
+  .chips span { font-weight:700; font-size:38px; padding:22px 36px; border-radius:999px; background:#fff; color:var(--p); }
+</style>
+</head>
+<body>
+
+<!-- 01 Lançamento: capa -->
+<section class="post" id="p01-1" style="background:var(--y); justify-content:center; align-items:center; padding:0">
+  <img src="../site/assets/billiebillie-logo-transparente.svg" style="width:760px" alt="">
+  <p style="position:absolute; bottom:150px; font:800 52px 'Rubik'; letter-spacing:-.02em">Presentes nada comuns.</p>
+  <span class="handle" style="justify-content:center">@billiebillie.br · billiebillie.com.br</span>
+</section>
+<!-- 01 Lançamento: as 10 -->
+<section class="post" id="p01-2" style="background:var(--p); color:var(--y)">
+  <span class="spark" style="top:96px; right:110px; background:var(--y)"></span>
+  <h2 class="tilt">10 canecas.<br>Zero paciência<br>para o comum.</h2>
+  <div class="grid10" id="grid10"></div>
+  <span class="handle" style="color:#fff"><span>Humor sem filtro</span><span>Link na bio</span></span>
+</section>
+
+<!-- 03 Como pedir -->
+<section class="post" id="p03-1" style="background:var(--y)">
+  <span class="kicker">Simples assim</span>
+  <h2>Como pedir a<br>sua caneca</h2>
+  <ol>
+    <li><span>Escolha no site <b>billiebillie.com.br</b></span></li>
+    <li><span>Coloque na sacola e finalize pelo <b>WhatsApp</b></span></li>
+    <li><span>Combine o <b>pagamento e o frete</b> com a gente</span></li>
+    <li><span>A gente embala com carinho e envia para <b>todo o Brasil</b></span></li>
+  </ol>
+  <span class="handle"><span>@billiebillie.br</span><span>Link na bio</span></span>
+</section>
+
+<!-- 05 Amigo secreto da firma -->
+<section class="post" id="p05-1" style="background:var(--c); color:#fff">
+  <span class="kicker" style="background:var(--y); color:var(--p)">Amigo secreto</span>
+  <h2 class="tilt">Tirou alguém<br>da firma?<br><span style="color:var(--y)">Resolvido.</span></h2>
+  <div class="grid4" id="grid4"></div>
+  <span class="handle"><span>@billiebillie.br</span><span>Peça pelo link na bio</span></span>
+</section>
+
+<!-- 07 Crie sua caneca -->
+<section class="post" id="p07-1" style="background:var(--p); color:#fff; justify-content:center">
+  <span class="spark" style="top:120px; right:120px; background:var(--y)"></span>
+  <span class="kicker" style="background:var(--c); color:#fff">Crie sua caneca</span>
+  <h1 class="tilt" style="color:var(--y)">Tem uma ideia?<br>A gente vira<br>caneca.</h1>
+  <div class="chips"><span>📸 Sua foto</span><span>✍️ Seu nome</span><span>💬 Aquela frase</span><span>🎨 Arte do zero</span></div>
+  <p style="margin-top:56px; max-width:26ch">Conta a ideia no WhatsApp, a gente cria a arte e te mostra antes de produzir.</p>
+  <span class="handle"><span>@billiebillie.br</span><span>Link na bio</span></span>
+</section>
+
+<!-- 09 Qual é a sua? -->
+<section class="post" id="p09-1" style="background:var(--l)">
+  <span class="kicker">Comenta aí 👇</span>
+  <h2 class="tilt">Qual dessas<br>é a sua cara?</h2>
+  <div class="grid4" id="grid4b" style="margin-top:70px"></div>
+  <span class="handle"><span>Responde com o número</span><span>@billiebillie.br</span></span>
+</section>
+
+<div id="prods"></div>
+
+<!-- STORIES (1080 x 1920). Margem segura: nada importante nos 250 px de cima e de baixo -->
+<section class="post story" id="s01" style="background:var(--y); padding:260px 90px">
+  <span class="kicker">Novidade no ar ✦</span>
+  <h1 class="tilt" style="font-size:150px">A loja<br>está no ar!</h1>
+  <p style="margin-top:40px; max-width:22ch; font-size:46px">10 canecas engraçadas, estampa na frente e no verso.</p>
+  <div class="grid10" id="grid10s" style="margin-top:70px"></div>
+  <span class="pill-big" style="position:absolute; left:90px; right:90px; bottom:270px">billiebillie.com.br</span>
+</section>
+<section class="post story" id="s02" style="background:var(--l); padding:260px 90px">
+  <span class="kicker">Enquete 👀</span>
+  <h1 class="tilt" style="font-size:124px">Qual você daria<br>pro seu chefe?</h1>
+  <div class="grid4" id="vs" style="margin-top:110px; gap:20px 30px"></div>
+  <p style="position:absolute; left:90px; right:90px; bottom:280px; text-align:center; font:800 64px 'Rubik'">Responde no direct:<br><span style="color:var(--c)">A ou B?</span></p>
+</section>
+<section class="post story" id="s03" style="background:var(--p); color:#fff; padding:260px 90px; justify-content:center">
+  <span class="spark" style="top:300px; right:120px; background:var(--y)"></span>
+  <h1 class="tilt" style="color:var(--y); font-size:140px">Presentes<br>nada<br>comuns.</h1>
+  <div class="chips" style="flex-direction:column; align-items:flex-start; margin-top:80px; gap:26px">
+    <span>🎨 Estampa frente e verso</span><span>🚚 Envio para todo o Brasil</span><span>🎁 Pronta para presentear</span>
+  </div>
+  <span class="pill-big" style="position:absolute; left:90px; right:90px; bottom:270px; background:var(--y); color:var(--p)">billiebillie.com.br</span>
+</section>
+
+<script>
+  const A = (id, f) => `../site/assets/canecas/${id}-${f}.webp`;
+  const ALL = ["caneca-cafe-antes-de-tudo","caneca-minha-paciencia-esta-carregando","caneca-preguica-premium","caneca-adulto-em-fase-de-testes","caneca-antissocial-amo-pessoas","caneca-salario-turista","caneca-surtando-com-elegancia","caneca-modo-despreocupado","caneca-edicao-limitada","caneca-trabalhador-brasileiro"];
+  document.getElementById("grid10").innerHTML = ALL.map((id) => `<div class="crop"><img src="${A(id,"frente")}" alt=""></div>`).join("");
+  document.getElementById("grid4").innerHTML = ["caneca-trabalhador-brasileiro","caneca-salario-turista","caneca-adulto-em-fase-de-testes","caneca-minha-paciencia-esta-carregando"].map((id) => `<div class="crop"><img src="${A(id,"frente")}" alt=""></div>`).join("");
+  document.getElementById("grid10s").innerHTML = ALL.map((id) => `<div class="crop"><img src="${A(id,"frente")}" alt=""></div>`).join("");
+  document.getElementById("vs").innerHTML = [["caneca-trabalhador-brasileiro","A"],["caneca-modo-despreocupado","B"]].map(([id, l]) => `<div class="crop" style="background:#fff; border-radius:40px; aspect-ratio:1"><img src="${A(id,"frente")}" alt="" style="top:-2%"><span class="vs-l">${l}</span></div>`).join("");
+  const q = ["caneca-antissocial-amo-pessoas","caneca-preguica-premium","caneca-modo-despreocupado","caneca-edicao-limitada"];
+  document.getElementById("grid4b").innerHTML = q.map((id, i) => `<div class="crop"><img src="${A(id,"frente")}" alt=""><span class="num" style="left:-10px; top:-20px">${i + 1}</span></div>`).join("");
+
+  // Carrosséis de produto: capa (frente), verso, foto em uso
+  const P = [
+    { n: "02", id: "caneca-cafe-antes-de-tudo", nome: "Café antes de tudo", cor: "#F6CE98", frente: "Não fale comigo<br>antes do café.", verso: "Depois também<br>não garanto.", frase: "Pra quem só vira gente depois do café." },
+    { n: "04", id: "caneca-trabalhador-brasileiro", nome: "Trabalhador Brasileiro", cor: "#FFBE98", frente: "Trabalhando<br>para realizar<br>sonhos.", verso: "Por enquanto,<br>os sonhos<br>do chefe.", frase: "Todo colega de trabalho merece uma." },
+    { n: "06", id: "caneca-surtando-com-elegancia", nome: "Surtando com elegância", cor: "#F9C5DA", frente: "Por fora,<br>plena.", verso: "Por dentro,<br>47 abas<br>abertas.", frase: "Pra amiga que dá conta de tudo (e surta em silêncio)." },
+    { n: "08", id: "caneca-salario-turista", nome: "Salário turista", cor: "#7FD3CF", frente: "Meu salário<br>é turista.", verso: "Chega, passeia<br>e vai embora.", frase: "Rir pra não chorar no dia 5." },
+    { n: "10", id: "caneca-minha-paciencia-esta-carregando", nome: "Minha paciência está carregando", cor: "#FFD45E", frente: "Minha paciência<br>está carregando...", verso: "Erro 404:<br>paciência não<br>encontrada.", frase: "Pra quem vive no modo paciência zero." },
+    { n: "11", id: "caneca-antissocial-amo-pessoas", nome: "Antissocial – Amo pessoas", cor: "#D7C2F2", frente: "Amo<br>pessoas.", verso: "Principalmente<br>quando estão<br>longe.", frase: "Socializar é bom. Ficar em paz é maravilhoso." },
+    { n: "12", id: "caneca-preguica-premium", nome: "Preguiça Premium", cor: "#A9DDF3", frente: "Preguiça<br>Premium.", verso: "Faço nada,<br>mas faço com<br>excelência!", frase: "Pra quem é especialista em descanso." },
+    { n: "13", id: "caneca-modo-despreocupado", nome: "Modo despreocupado", cor: "#FFE48A", frente: "Problemas?<br>Tenho.", verso: "Vontade de<br>resolver?<br>Nenhuma.", frase: "Os problemas podem esperar. O café, não." },
+    { n: "14", id: "caneca-adulto-em-fase-de-testes", nome: "Adulto em fase de testes", cor: "#C8E7D2", frente: "Adulto em<br>fase de testes.", verso: "Contém falhas<br>de fabricação.", frase: "A vida adulta não veio com manual." },
+    { n: "15", id: "caneca-edicao-limitada", nome: "Edição limitada", cor: "#B9C8F7", frente: "Não sou<br>difícil.", verso: "Edição limitada<br>com defeitos<br>exclusivos.", frase: "Ser diferente não é defeito. É exclusividade." }
+  ];
+  document.getElementById("prods").outerHTML = P.map((p) => `
+<section class="post" id="p${p.n}-1" style="background:${p.cor}">
+  <span class="kicker">Humor sem filtro</span>
+  <h2 class="tilt">${p.frente}</h2>
+  <img class="hero-mug" src="${A(p.id,"frente")}" alt="" style="bottom:70px; width:980px">
+  <span class="handle" style="bottom:56px"><span>${p.nome}</span><span>Arrasta pro lado →</span></span>
+</section>
+<section class="post" id="p${p.n}-2" style="background:#fff">
+  <span class="kicker" style="background:${p.cor}; color:var(--p)">No verso</span>
+  <h2 class="tilt">${p.verso}</h2>
+  <img class="hero-mug" src="${A(p.id,"verso")}" alt="" style="bottom:70px; width:980px">
+  <span class="handle" style="bottom:56px"><span>Estampa frente e verso</span><span>Cerâmica 325 ml</span></span>
+</section>
+<section class="post" id="p${p.n}-3" style="padding:0">
+  <img class="photo" src="${A(p.id,"uso")}" alt="">
+  <div class="band"><span>${p.frase}</span><small>Link na bio ↗</small></div>
+</section>`).join("");
+
+  Promise.all([...document.images].map((i) => i.complete ? 1 : new Promise((r) => { i.onload = i.onerror = r; })))
+    .then(() => document.fonts.ready).then(() => { document.body.dataset.ready = "1"; });
+</script>
+</body>
+</html>

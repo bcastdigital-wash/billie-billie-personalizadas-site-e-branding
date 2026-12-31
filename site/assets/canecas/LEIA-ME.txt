@@ -1,0 +1,15 @@
+Coloque aqui os mockups das canecas.
+
+Tamanho: 1200 x 1200 px, PNG com fundo transparente (ou WebP), até ~300 KB.
+TAMANHO PADRÃO (todas iguais): corpo da caneca com 820 px de altura e a base na linha 1040 px.
+Pode mandar do jeito que sair do mockup: eu padronizo o tamanho antes de colocar no site.
+
+Cada caneca tem 2 arquivos, com o MESMO enquadramento:
+  nome-da-caneca-frente.png  -> alça à direita, arte principal
+  nome-da-caneca-verso.png   -> alça à esquerda, outro lado da caneca
+
+No config.js, na caneca:
+  foto: "assets/canecas/nome-da-caneca-frente.png",
+  fotoVerso: "assets/canecas/nome-da-caneca-verso.png",
+
+No site, a caneca gira e mostra o verso quando o mouse passa por cima (no celular, com um toque na foto).

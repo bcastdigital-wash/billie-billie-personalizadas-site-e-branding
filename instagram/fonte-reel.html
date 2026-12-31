@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Reels — vira a caneca</title>
+<!-- Quadros do reels 1080x1920. render(t) desenha o instante t (segundos); o script grava 30 quadros por segundo. -->
+<link rel="stylesheet" href="../site/fonts.css">
+<style>
+  html, body { margin:0; width:1080px; height:1920px; overflow:hidden; }
+  #st { position:relative; width:1080px; height:1920px; overflow:hidden; font-family:"Montserrat"; color:#3F0941; }
+  .k { position:absolute; left:90px; top:270px; background:#3F0941; color:#FEE33F; font:700 38px "Montserrat"; padding:16px 32px; border-radius:999px; }
+  .t { position:absolute; left:90px; right:90px; top:370px; font:800 108px/1 "Rubik"; letter-spacing:-.035em; transform:rotate(-3deg); transform-origin:left bottom; }
+  .mug { position:absolute; left:50%; top:1180px; width:1120px; height:1120px; translate:-50% -50%; }
+  .mug img { position:absolute; inset:0; width:100%; filter:drop-shadow(0 34px 40px rgb(63 9 65 / .25)); }
+  .lbl { position:absolute; left:0; right:0; bottom:300px; text-align:center; font:700 40px "Montserrat"; }
+  .h { position:absolute; left:0; right:0; bottom:220px; text-align:center; font:700 34px "Montserrat"; opacity:.8; }
+  .end { position:absolute; inset:0; background:#FEE33F; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:70px; }
+  .end img { width:760px; }
+  .end b { font:800 70px "Rubik"; letter-spacing:-.02em; }
+  .end span { background:#3F0941; color:#FEE33F; font:800 62px "Rubik"; padding:30px 64px; border-radius:999px; }
+</style>
+</head>
+<body>
+<div id="st"></div>
+<script>
+  const M = [
+    ["caneca-cafe-antes-de-tudo", "#F6CE98", "Não fale comigo<br>antes do café.", "Depois também<br>não garanto."],
+    ["caneca-trabalhador-brasileiro", "#FFBE98", "Trabalhando<br>para realizar<br>sonhos.", "Por enquanto,<br>os sonhos<br>do chefe."],
+    ["caneca-surtando-com-elegancia", "#F9C5DA", "Por fora,<br>plena.", "Por dentro,<br>47 abas<br>abertas."],
+    ["caneca-salario-turista", "#7FD3CF", "Meu salário<br>é turista.", "Chega, passeia<br>e vai embora."],
+    ["caneca-antissocial-amo-pessoas", "#D7C2F2", "Amo<br>pessoas.", "Principalmente<br>quando estão<br>longe."],
+    ["caneca-modo-despreocupado", "#FFE48A", "Problemas?<br>Tenho.", "Vontade de<br>resolver?<br>Nenhuma."],
+    ["caneca-minha-paciencia-esta-carregando", "#FFD45E", "Minha paciência<br>está carregando...", "Erro 404:<br>paciência não<br>encontrada."],
+    ["caneca-edicao-limitada", "#B9C8F7", "Não sou<br>difícil.", "Edição limitada<br>com defeitos<br>exclusivos."],
+    ["caneca-adulto-em-fase-de-testes", "#C8E7D2", "Adulto em<br>fase de testes.", "Contém falhas<br>de fabricação."],
+    ["caneca-preguica-premium", "#A9DDF3", "Preguiça<br>Premium.", "Faço nada,<br>mas faço com<br>excelência!"]
+  ];
+  const SEG = 2.0, FLIP0 = 0.85, FLIP1 = 1.15, END = 2.6;
+  window.DURATION = M.length * SEG + END;
+  const st = document.getElementById("st");
+  const img = (id, f) => `../site/assets/canecas/${id}-${f}.webp`;
+  // pré-carrega tudo
+  const pre = M.flatMap(([id]) => ["frente", "verso"].map((f) => { const i = new Image(); i.src = img(id, f); return i; }));
+  const ease = (x) => x < .5 ? 2 * x * x : 1 - Math.pow(-2 * x + 2, 2) / 2;
+  window.render = (t) => {
+    const i = Math.floor(t / SEG);
+    if (i >= M.length) {
+      const e = Math.min(1, (t - M.length * SEG) / .35);
+      st.innerHTML = `<div class="end" style="opacity:1"><img src="../site/assets/billiebillie-logo-transparente.svg" alt="" style="transform:scale(${.85 + .15 * ease(e)})"><b>10 canecas. Zero paciência<br>para o comum.</b><span>billiebillie.com.br</span></div>`;
+      st.querySelector("b").style.textAlign = "center";
+      return;
+    }
+    const [id, cor, fr, vs] = M[i];
+    const u = t - i * SEG;
+    const verso = u >= (FLIP0 + FLIP1) / 2;
+    let sx = 1;
+    if (u > FLIP0 && u < FLIP1) { const p = (u - FLIP0) / (FLIP1 - FLIP0); sx = Math.abs(Math.cos(Math.PI * ease(p))); sx = Math.max(sx, .02); }
+    const pop = u < .18 ? .92 + .08 * ease(u / .18) : 1;
+    st.style.background = cor;
+    st.innerHTML = `
+      <span class="k">${verso ? "↻ No verso" : `Vira a caneca 👀 ${i + 1}/10`}</span>
+      <div class="t">${verso ? vs : fr}</div>
+      <div class="mug" style="transform:scale(${sx * pop}, ${pop})"><img src="${img(id, verso ? "verso" : "frente")}" alt=""></div>
+      <div class="h">@billiebillie.br</div>`;
+  };
+  Promise.all(pre.map((i) => i.decode().catch(() => {}))).then(() => document.fonts.ready).then(() => { render(0); document.body.dataset.ready = "1"; });
+</script>
+</body>
+</html>

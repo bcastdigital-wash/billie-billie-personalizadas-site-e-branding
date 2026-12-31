@@ -1,0 +1,28 @@
+# Repositório PÚBLICO: nada privado entra aqui.
+
+# Artes abertas, fichas e arquivos de produção (nunca publicar)
+/produtos/
+
+# Dados do CRM: custos, insumos, lucro e pedidos de clientes
+/crm/dados/
+
+# Configuração privada do servidor (senhas do banco e chave do Mercado Pago)
+billie-privado/
+*config.php
+.env
+.env.*
+*.pem
+*.key
+
+# Fotos de clientes (galeria "Feitas para clientes") — fora até a dona autorizar
+/site/assets/galeria/
+
+# Arquivos gerados e pacotes instalados
+build/
+node_modules/
+__pycache__/
+*.zip
+.DS_Store
+
+# Arte aberta usada no Reels (arquivo de impressão)
+/instagram/reels-personalizada/imagens/IMG3-arte.webp

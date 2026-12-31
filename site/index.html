@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Billie Billie Personalizados | Canecas para presentear com envio para todo o Brasil</title>
+  <meta name="description" content="Canecas criativas para presentear: canecas engraçadas com estampa frente e verso, cerâmica 325 ml e canecas personalizadas. Envio para todo o Brasil e desconto no Pix.">
+  <meta name="theme-color" content="#FEE33F">
+  <meta property="og:title" content="Billie Billie Personalizados">
+  <meta property="og:description" content="Presentes nada comuns. Canecas com envio para todo o Brasil.">
+  <meta property="og:image" content="https://billiebillie.com.br/assets/billiebillie-avatar-instagram.png">
+  <meta property="og:url" content="https://billiebillie.com.br/">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="https://billiebillie.com.br/">
+  <meta property="og:locale" content="pt_BR">
+  <link rel="icon" type="image/svg+xml" href="assets/billiebillie-avatar-instagram.svg">
+  <link rel="preload" href="assets/fonts/rubik.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="styles.css?v=15">
+</head>
+<body>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+  <div class="announce" aria-label="Avisos da loja">
+    <p id="announce"></p>
+  </div>
+
+  <header class="header">
+    <button class="icon-btn menu-btn" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="mainNav">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+    </button>
+    <a class="brand" href="#topo" aria-label="Billie Billie Personalizados, início">
+      <img src="assets/billiebillie-simbolo-transparente.svg" alt="" width="110" height="70">
+    </a>
+    <nav class="nav" id="mainNav" aria-label="Principal">
+      <a href="#categorias">Categorias</a>
+      <a href="#destaque" id="navDestaque">Sotaque</a>
+      <a href="#mais-vendidas">Mais vendidas</a>
+      <a href="#loja">Todos os produtos</a>
+      <a href="#sob-encomenda" class="nav-plus">Sob encomenda</a>
+    </nav>
+    <div class="header-actions">
+      <label class="search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="m16 16 4 4" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+        <input id="search" type="search" placeholder="Buscar produto" aria-label="Buscar produto">
+      </label>
+      <button class="bag-btn" type="button" aria-controls="sacola" aria-expanded="false" aria-label="Abrir sacola">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 8h13l-1.1 11a2 2 0 0 1-2 1.8H8.6a2 2 0 0 1-2-1.8L5.5 8Zm3.5 0a3 3 0 0 1 6 0" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+        <span class="bag-count" aria-live="polite">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <!-- CARROSSEL PRINCIPAL -->
+    <section class="hero" id="topo" aria-roledescription="carrossel" aria-label="Coleções em destaque">
+      <div class="hero-fx" aria-hidden="true"><i class="cf cf-c cf-w" style="left:6%;top:6%;--d:0s"></i><i class="cf cf-q cf-a" style="left:18%;top:4%;--d:1.5s"></i><i class="cf cf-t cf-k" style="left:33%;top:8%;--d:3s"></i><i class="cf cf-c cf-a" style="left:47%;top:3%;--d:0.8s"></i><i class="cf cf-s cf-w" style="left:60%;top:11%;--d:2.2s"></i><i class="cf cf-q cf-k" style="left:73%;top:5%;--d:4s"></i><i class="cf cf-c cf-w" style="left:87%;top:9%;--d:1.1s"></i><i class="cf cf-t cf-a" style="left:97%;top:30%;--d:2.8s"></i><i class="cf cf-s cf-k" style="left:95%;top:58%;--d:0.4s"></i><i class="cf cf-c cf-a cf-b" style="left:56%;top:90%;--d:3.4s"></i><i class="cf cf-q cf-w cf-b" style="left:70%;top:94%;--d:2s"></i><i class="cf cf-s cf-a cf-b" style="left:2%;top:94%;--d:1.2s"></i><i class="cf cf-c cf-w cf-b" style="left:42%;top:96%;--d:4.2s"></i><i class="cf cf-t cf-k cf-b" style="left:99%;top:85%;--d:0.6s"></i></div>
+      <div class="hero-track" id="heroTrack"></div>
+      <div class="hero-ui">
+        <div class="hero-tabs" id="heroTabs" role="tablist" aria-label="Escolher coleção"></div>
+        <div class="hero-arrows">
+          <button type="button" class="round-btn" id="heroPrev" aria-label="Coleção anterior">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <button type="button" class="round-btn" id="heroPause" aria-label="Pausar carrossel">
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="i-pause"><path d="M9 6v12M15 6v12" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="i-play"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg>
+          </button>
+          <button type="button" class="round-btn" id="heroNext" aria-label="Próxima coleção">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAIXA EM MOVIMENTO -->
+    <div class="ticker" aria-hidden="true"><div class="ticker-row" id="ticker"></div></div>
+
+    <!-- OCASIÕES -->
+    <section class="band" id="categorias" aria-labelledby="oc-t">
+      <div class="head head-row">
+        <div class="head-title">
+          <h2 id="oc-t">Escolha pela categoria</h2>
+          <p class="note note-occ" aria-hidden="true"><svg viewBox="0 0 120 70"><path class="draw" d="M10 14C24 50 60 62 100 52M88 44l13 8-10 11"/></svg><span>novos modelos toda semana</span></p>
+        </div>
+        <div class="row-arrows">
+          <button type="button" class="round-btn" id="occPrev" aria-label="Ver anteriores">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <button type="button" class="round-btn" id="occPause" aria-label="Pausar carrossel" aria-pressed="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="i-pause"><path d="M9 6v12M15 6v12" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="i-play"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg>
+          </button>
+          <button type="button" class="round-btn" id="occNext" aria-label="Ver próximas">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+      </div>
+      <div class="bc-viewport occ-viewport" id="occView"><ul class="bc-track occasions" id="occRow"></ul></div>
+    </section>
+
+    <!-- DESTAQUE DO MOMENTO (hoje: Sotaque Brasileiro). Troque o tema em config.js, campo "destaque". -->
+    <section class="band sq-band" id="destaque" aria-labelledby="sq-t">
+      <div class="head head-row">
+        <div class="head-title">
+          <div>
+            <p class="sq-kicker" id="sqKicker">Coleção Sotaque Brasileiro</p>
+            <h2 id="sq-t">O Brasil não fala igual. <span>Mas toma café junto.</span></h2>
+          </div>
+          <p class="note note-sq" aria-hidden="true"><span id="sqNote">qual é o seu?</span><svg viewBox="0 0 120 70"><path class="draw" d="M8 56C30 64 70 60 88 30M76 32l13-6 3 14"/></svg></p>
+        </div>
+        <div class="row-arrows">
+          <button type="button" class="round-btn" id="sqPrev" aria-label="Ver anteriores">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <button type="button" class="round-btn" id="sqPause" aria-label="Pausar carrossel" aria-pressed="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="i-pause"><path d="M9 6v12M15 6v12" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="i-play"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg>
+          </button>
+          <button type="button" class="round-btn" id="sqNext" aria-label="Ver próximos">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+      </div>
+      <div class="bc-viewport sq-viewport" id="sqView"><ul class="bc-track" id="sqRow"></ul></div>
+      <p class="sq-foot"><a class="btn btn-yellow" id="sqMore" href="#loja" data-filter-link="sotaque">Ver todas as canecas do Sotaque</a></p>
+    </section>
+
+    <!-- MAIS VENDIDAS -->
+    <section class="band band-tint" id="mais-vendidas" aria-labelledby="mv-t">
+      <div class="head head-row">
+        <div class="head-title">
+          <h2 id="mv-t">As mais vendidas</h2>
+          <p class="note note-best" aria-hidden="true"><span>as queridinhas da galera</span><svg viewBox="0 0 120 70"><path class="draw" d="M8 56C30 64 70 60 88 30M76 32l13-6 3 14"/></svg></p>
+        </div>
+        <div class="row-arrows">
+          <button type="button" class="round-btn" id="bestPrev" aria-label="Ver anteriores">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <button type="button" class="round-btn" id="bestPause" aria-label="Pausar carrossel" aria-pressed="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="i-pause"><path d="M9 6v12M15 6v12" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="i-play"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg>
+          </button>
+          <button type="button" class="round-btn" id="bestNext" aria-label="Ver próximas">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+      </div>
+      <div class="bc-viewport" id="bestView"><ul class="bc-track" id="bestRow"></ul></div>
+    </section>
+
+    <!-- DOIS BANNERS -->
+    <section class="band duo" id="destaques" aria-label="Destaques">
+      <a class="promo promo-coral" href="#loja" data-filter-link="engracadas">
+        <div class="promo-copy">
+          <h2>Amigo secreto resolvido</h2>
+          <p>Canecas a partir de R$&nbsp;29,90 no Pix. Peça com antecedência para chegar antes do Natal.</p>
+          <span class="btn btn-light">Ver canecas engraçadas</span>
+        </div>
+        <div class="promo-mugs" data-mugs="caneca-trabalhador-brasileiro,caneca-surtando-com-elegancia"></div>
+      </a>
+      <a class="promo promo-plum" href="#sob-encomenda">
+        <div class="promo-copy">
+          <h2>Crie sua caneca</h2>
+          <p>Foto, nome, frase ou uma arte do zero. Conte a ideia e a gente cria com você.</p>
+          <span class="btn btn-yellow">Quero personalizar</span>
+        </div>
+        <div class="promo-mugs" data-mugs="caneca-edicao-limitada,caneca-antissocial-amo-pessoas"></div>
+      </a>
+    </section>
+
+    <!-- LOJA COMPLETA -->
+    <section class="band" id="loja" aria-labelledby="loja-t">
+      <div class="head">
+        <h2 id="loja-t">Todos os produtos</h2>
+      </div>
+      <div class="chips" id="chips" role="toolbar" aria-label="Filtrar por categoria"></div>
+      <div class="groups" id="groups"></div>
+      <ul class="product-grid" id="grid" hidden></ul>
+      <p class="empty" id="empty" hidden>Nenhuma caneca encontrada. Tente outra palavra ou veja todas as categorias.</p>
+    </section>
+
+    <!-- POR QUE A BILLIE: itens com física, dá para arrastar -->
+    <section class="why" id="por-que" aria-labelledby="why-t">
+      <div class="why-head">
+        <h2 id="why-t">Feita com capricho, do começo ao fim</h2>
+        <p class="note note-why" aria-hidden="true">
+          <span>arrasta pra brincar!</span>
+          <svg viewBox="0 0 120 70"><path class="draw" d="M6 10C40 4 78 14 92 44M80 40l13 8 4-15"/></svg>
+        </p>
+      </div>
+      <div class="why-box" id="whyBox">
+        <ul class="why-items" aria-label="Por que comprar na Billie Billie">
+          <li class="pill pill-plum">Envio para todo o Brasil</li>
+          <li class="pill pill-coral">Estampa frente e verso</li>
+          <li class="pill pill-white">Cerâmica 325 ml</li>
+          <li class="pill pill-yellow">Embalagem caprichada</li>
+          <li class="pill pill-lilac">Rastreio no WhatsApp</li>
+          <li class="pill pill-white">Cores que não desbotam</li>
+          <li class="pill pill-plum">Arte exclusiva</li>
+          <li class="pill pill-coral">Pronta para presentear</li>
+          <li class="bit bit-star" aria-hidden="true"></li>
+          <li class="bit bit-star bit-yellow" aria-hidden="true"></li>
+          <li class="bit bit-dot" aria-hidden="true"></li>
+          <li class="bit bit-mug" aria-hidden="true" data-mug="coral" data-art="amor"></li>
+          <li class="bit bit-mug" aria-hidden="true" data-mug="magica" data-art="magica"></li>
+          <li class="bit bit-mug" aria-hidden="true" data-mug="ameixa" data-art="cafe"></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- SOB ENCOMENDA: a jornada da caneca (animação guiada pela rolagem) -->
+    <section class="story" id="sob-encomenda" aria-labelledby="ce-t">
+      <div class="story-pin">
+        <div class="story-copy">
+          <h2 id="ce-t">Tem uma ideia? A gente cria a caneca.</h2>
+          <p class="story-lead">Para presentes únicos, empresas e festas. Você manda o conceito e a gente cuida do resto.</p>
+          <ol class="story-steps" id="storySteps">
+            <li><button type="button"><strong>A ideia</strong><span>Você pensa no presente perfeito e conta pra gente.</span></button></li>
+            <li><button type="button"><strong>O pedido</strong><span>Pede pelo site ou WhatsApp e manda fotos e referências.</span></button></li>
+            <li><button type="button"><strong>Layout e mockup</strong><span>Criamos a arte, mostramos a caneca pronta e você aprova.</span></button></li>
+            <li><button type="button"><strong>Produção e embalagem</strong><span>Produzimos e embalamos com todo o cuidado.</span></button></li>
+            <li><button type="button"><strong>Na sua casa</strong><span>Enviamos com rastreio para qualquer lugar do Brasil.</span></button></li>
+          </ol>
+          <a class="btn btn-plum" href="#" data-whatsapp="custom">Pedir orçamento no WhatsApp</a>
+        </div>
+        <div class="story-stage" id="storyStage" role="img" aria-label="Animação da jornada da caneca personalizada: da ideia até a entrega na casa do cliente"></div>
+      </div>
+    </section>
+
+    <!-- FEITAS PARA CLIENTES: exemplos de canecas sob encomenda (lista em config.js → galeria) -->
+    <section class="band gal" id="feitas-para-clientes" aria-labelledby="gal-t" hidden>
+      <div class="head">
+        <h2 id="gal-t">Feitas para clientes</h2>
+        <p class="gal-lead">Cada uma é única, criada a partir da ideia, das fotos e das manias de quem vai ganhar. Gostou de alguma? A gente faz uma assim para você.</p>
+      </div>
+      <ul class="gal-grid" id="galGrid"></ul>
+    </section>
+
+    <!-- INSTAGRAM -->
+    <section class="band insta" aria-labelledby="ig-t">
+      <div class="head head-row">
+        <h2 id="ig-t">@billiebillie.br</h2>
+        <a class="btn btn-plum" href="https://www.instagram.com/billiebillie.br/" target="_blank" rel="noopener">Seguir no Instagram</a>
+      </div>
+      <a class="insta-row" href="https://www.instagram.com/billiebillie.br/" target="_blank" rel="noopener" aria-label="Abrir o Instagram @billiebillie.br">
+        <img src="assets/insta-cafe.webp" alt="" loading="lazy" width="270" height="338">
+        <img src="assets/insta-plena.webp" alt="" loading="lazy" width="270" height="338">
+        <img src="assets/insta-crie.webp" alt="" loading="lazy" width="270" height="338">
+        <img src="assets/insta-salario.webp" alt="" loading="lazy" width="270" height="338">
+      </a>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="foot-brand">
+      <img src="assets/billiebillie-logo-negativo-transparente.svg" alt="Billie Billie Personalizados" width="150" height="100">
+      <p>Presentes nada comuns.</p>
+    </div>
+    <nav aria-label="Loja"><h3>Loja</h3><a href="#categorias">Categorias</a><a href="#mais-vendidas">Mais vendidas</a><a href="#loja">Todos os produtos</a><a href="#sob-encomenda">Sob encomenda</a></nav>
+    <nav aria-label="Ajuda"><h3>Ajuda</h3><a href="ajuda.html#entrega">Prazos e entrega</a><a href="ajuda.html#trocas">Trocas e devoluções</a><a href="ajuda.html#cuidados">Cuidados com a caneca</a><a href="ajuda.html#privacidade">Privacidade</a></nav>
+    <nav aria-label="Contato"><h3>Fale com a gente</h3><a href="#" data-whatsapp="duvida">WhatsApp</a><a href="https://www.instagram.com/billiebillie.br/" target="_blank" rel="noopener">Instagram</a><a href="mailto:contato@billiebillie.com.br">contato@billiebillie.com.br</a></nav>
+    <p class="legal">© <span id="ano"></span> Billie Billie Personalizados. Canecas criativas com envio para todo o Brasil.</p>
+  </footer>
+
+  <!-- SACOLA -->
+  <div class="scrim" id="scrim" hidden></div>
+  <aside class="drawer" data-lenis-prevent id="sacola" aria-label="Sacola" aria-hidden="true" tabindex="-1">
+    <div class="drawer-head">
+      <h2>Sua sacola</h2>
+      <button type="button" class="round-btn" id="closeBag" aria-label="Fechar sacola">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+    <ul class="bag-items" id="bagItems"></ul>
+    <div class="bag-empty" id="bagEmpty">
+      <p>Sua sacola está vazia.</p>
+      <a class="btn btn-plum" href="#mais-vendidas" data-close-bag>Ver as mais vendidas</a>
+    </div>
+    <div class="bag-foot" id="bagFoot">
+      <p class="subtotal"><span>Subtotal</span><strong id="subtotal"></strong></p>
+      <p class="pix-line" id="pixLine"></p>
+      <button type="button" class="btn btn-coral btn-wide" id="checkout">Finalizar compra</button>
+      <p class="hint">Frete e entrega você escolhe no próximo passo.</p>
+    </div>
+    <form class="co" id="coForm" hidden novalidate>
+      <button type="button" class="co-back" id="coBack">← Voltar para a sacola</button>
+      <fieldset>
+        <legend>Seus dados</legend>
+        <label>Nome completo<input name="nome" autocomplete="name" required maxlength="80"></label>
+        <div class="co-row">
+          <label>WhatsApp<input name="tel" type="tel" inputmode="tel" autocomplete="tel" placeholder="(43) 99999-9999" required maxlength="16"></label>
+          <label>E-mail<input name="email" type="email" autocomplete="email" required maxlength="120"></label>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Entrega</legend>
+        <label class="co-cep">CEP<input name="cep" inputmode="numeric" autocomplete="postal-code" placeholder="00000-000" maxlength="9"><small id="cepMsg"></small></label>
+        <div class="co-opts" id="coShip" role="radiogroup" aria-label="Forma de entrega"></div>
+        <div class="co-addr" id="coAddr" hidden>
+          <label>Rua<input name="rua" autocomplete="address-line1" maxlength="120"></label>
+          <div class="co-row co-row-n">
+            <label>Número<input name="numero" inputmode="numeric" maxlength="20"></label>
+            <label>Complemento<input name="compl" autocomplete="address-line2" maxlength="60" placeholder="opcional"></label>
+          </div>
+          <label>Bairro<input name="bairro" maxlength="80"></label>
+          <div class="co-row co-row-uf">
+            <label>Cidade<input name="cidade" autocomplete="address-level2" maxlength="80"></label>
+            <label>UF<input name="uf" autocomplete="address-level1" maxlength="2"></label>
+          </div>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Pagamento</legend>
+        <div class="co-opts" id="coPay" role="radiogroup" aria-label="Forma de pagamento"></div>
+      </fieldset>
+      <label class="co-obs">Observação (opcional)<textarea name="obs" rows="2" maxlength="300" placeholder="Ex.: é presente, não mandar nota com valor"></textarea></label>
+      <dl class="co-sum" id="coSum"></dl>
+      <p class="co-err" id="coErr" role="alert"></p>
+      <button type="submit" class="btn btn-coral btn-wide" id="coGo">Ir para o pagamento</button>
+      <p class="hint" id="coHint"></p>
+      <button type="button" class="co-wa" id="coWhats">Prefiro finalizar pelo WhatsApp</button>
+    </form>
+  </aside>
+
+  <dialog class="od" id="orderDlg" aria-labelledby="odTitle"><div class="od-in" id="odBody"></div></dialog>
+
+  <dialog class="pv" id="pv" data-lenis-prevent aria-labelledby="pvTitle"><div class="pv-in" id="pvBody"></div></dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/ScrollTrigger.min.js"></script>
+  <script src="assets/vendor/SplitText.min.js"></script>
+  <script src="assets/vendor/DrawSVGPlugin.min.js"></script>
+  <script src="assets/vendor/InertiaPlugin.min.js"></script>
+  <script src="assets/vendor/lenis.min.js"></script>
+  <script src="assets/vendor/matter.min.js"></script>
+  <script src="config.js?v=59"></script>
+  <script src="mug.js?v=2"></script>
+  <script src="icons.js?v=3"></script>
+  <script src="app.js?v=24"></script>
+  <script src="slider.js?v=5"></script>
+  <script src="story.js?v=4"></script>
+  <script src="anim.js?v=2"></script>
+</body>
+</html>

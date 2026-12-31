@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<!--CRM-META-->
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<link rel="apple-touch-icon" href="/icone-180.png"><link rel="icon" type="image/png" sizes="192x192" href="/icone-192.png"><link rel="manifest" href="/revenda.webmanifest">
+<meta name="apple-mobile-web-app-title" content="Billie Revenda"><meta name="application-name" content="Billie Revenda"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="theme-color" content="#FEE33F">
+<title>Revenda · Billie Billie</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Rubik:wght@700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--am:#FEE33F;--pl:#3F0941;--co:#FC4436;--co2:light-dark(#FFDCD6,#4a1712);--ok:#22c55e;--ok2:#16a34a;
+--bg:light-dark(#fff,#170818);--ink:light-dark(#3F0941,#F3E8F3);--mute:light-dark(#6B4A6D,#c3a9c5);--mist:light-dark(#F3E8F3,#2a122b);--line:light-dark(#e6d8e6,#3a1f3b);--card:light-dark(#fff,#211022)}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Montserrat,system-ui,sans-serif}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;min-height:44px;padding:0 20px;border-radius:999px;border:2px solid var(--ink);background:var(--card);font-weight:700}
+button.primary{background:var(--pl);border-color:var(--pl);color:#F3E8F3}
+button:disabled{opacity:.5;cursor:default}
+:focus-visible{outline:3px solid var(--co);outline-offset:2px}
+h1,h2,h3{font-family:Rubik,Montserrat,sans-serif;font-weight:800;line-height:1.1;margin:0}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+.top{background:var(--am);border-bottom:3px solid var(--pl);position:sticky;top:0;z-index:5}
+.bar{display:flex;align-items:center;gap:12px;min-height:72px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#3F0941}.brand img{height:46px}
+.pill{font:700 12px Montserrat,sans-serif;background:var(--pl);color:var(--am);padding:4px 10px;border-radius:999px}
+.bar .sp{flex:1}.oi{font-weight:700;color:#3F0941;font-size:14px}
+.bar form{margin:0}.bar form button{background:transparent;border:0;color:#3F0941;text-decoration:underline;padding:0 6px}
+.band{background:var(--mist);padding:30px 0 28px;position:relative;overflow:hidden}
+.band::after{content:"";position:absolute;right:-60px;top:-60px;width:240px;height:240px;border-radius:50%;background:var(--am);opacity:.9}
+.band .wrap{position:relative;z-index:1}
+.lbl{font-weight:700;margin:0}.big{font:800 clamp(48px,9vw,92px)/1.05 Rubik,sans-serif;margin:4px 0}
+.sub{margin:0;color:var(--mute);font-weight:600}
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:20px}
+.figs div{padding:14px 18px;background:var(--card);border-radius:20px;border:2px solid var(--ink)}
+.figs b{display:block;font:800 clamp(20px,3vw,30px)/1.1 Rubik,sans-serif}.figs span{font-size:13px;font-weight:600;color:var(--mute)}
+.figs .ok b{color:var(--ok2)}
+@media(max-width:700px){.figs{grid-template-columns:repeat(2,minmax(0,1fr))}.oi{display:none}.band::after{width:130px;height:130px;right:-40px;top:-40px}}
+.tabs{display:flex;gap:8px;margin:24px 0 8px}
+.inst{display:flex;align-items:center;gap:14px;margin-top:22px;padding:14px 16px;border-radius:22px;border:2px solid var(--pl);background:light-dark(#FFF8D1,#2a2410)}
+.inst img{width:52px;height:52px;border-radius:14px;flex:none}
+.inst p{margin:0;flex:1;font-weight:600;font-size:14px;line-height:1.35}.inst p b{display:block;font:800 16px Rubik,sans-serif}
+.inst .ib{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}.inst button{min-height:40px;padding:0 14px;font-size:14px}
+.inst .x2{border:0;background:transparent;text-decoration:underline;color:var(--mute);padding:0 6px}
+@media(max-width:520px){.inst{flex-wrap:wrap}.inst .ib{width:100%;justify-content:stretch}.inst .ib button{flex:1}}
+.pas{margin:10px 0 0;padding:0;list-style:none;counter-reset:p}
+.pas li{counter-increment:p;display:flex;gap:12px;align-items:flex-start;margin-top:12px;font-weight:600}
+.pas li::before{content:counter(p);flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--pl);color:var(--am);font:800 15px Rubik,sans-serif}
+.ico{display:inline-grid;place-items:center;min-width:26px;height:26px;padding:0 6px;border-radius:8px;background:var(--mist);font-weight:800;vertical-align:middle}
+.sis{display:flex;gap:8px;margin-top:14px}.sis button{flex:1;min-height:40px;border-color:var(--line);font-size:14px}.sis button[aria-pressed=true]{background:var(--pl);border-color:var(--pl);color:var(--am)}
+.tabs button{border-color:transparent;background:var(--mist)}.tabs button[aria-pressed=true]{background:var(--pl);color:var(--am);border-color:var(--pl)}
+main{padding-bottom:60px}
+.lead{color:var(--mute);font-weight:600;margin:6px 0 0}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:14px 0 6px;scrollbar-width:none}
+.chips button{flex:none;min-height:38px;padding:0 14px;border:2px solid var(--line);background:var(--card);font-size:14px}
+.chips button[aria-pressed=true]{border-color:var(--pl);background:var(--pl);color:var(--am)}
+.busca{width:100%;min-height:48px;padding:8px 16px;border:2px solid var(--line);border-radius:999px;background:var(--card);margin-top:14px;font-size:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:14px;margin-top:14px}
+.pc{display:flex;flex-direction:column;text-align:left;padding:10px 10px 14px;min-height:0;border-radius:22px;border:2px solid var(--line);background:var(--card);font-weight:600}
+.pc:hover{border-color:var(--pl)}
+.pc img{width:100%;aspect-ratio:1;object-fit:contain;border-radius:16px;background:var(--mist)}
+.pc .t{font-size:12px;color:var(--mute);margin-top:8px}.pc .n{font:800 15px/1.2 Rubik,sans-serif;margin-top:2px}
+.pc .pr{margin-top:6px;font-size:14px}.pc .pr b{font-size:16px}
+.pc .gan{margin-top:6px;align-self:flex-start;font-size:12px;font-weight:700;background:light-dark(#d9f2e3,#14532d);color:light-dark(#14532d,#d9f2e3);padding:3px 9px;border-radius:999px}
+dialog{border:0;padding:0;border-radius:26px;width:min(560px,94vw);max-height:92vh;background:var(--card);color:var(--ink);box-shadow:0 30px 80px #0006}
+dialog::backdrop{background:#3f094199}
+@media(max-width:600px){dialog{width:100vw;max-width:100vw;max-height:94vh;margin:auto 0 0;border-radius:26px 26px 0 0}}
+.dh{display:flex;gap:14px;align-items:center;padding:18px 20px;border-bottom:2px solid var(--line)}
+.dh img{width:72px;height:72px;object-fit:contain;border-radius:14px;background:var(--mist)}
+.dh .x{margin-left:auto;width:44px;padding:0;border-color:var(--line)}
+dialog[open]>form{display:flex;flex-direction:column;max-height:inherit}
+dialog .dh,dialog .df{flex:none}
+.db{padding:6px 20px 20px;overflow:auto;flex:1 1 auto;min-height:0;overscroll-behavior:contain}
+[hidden]{display:none!important}
+label{display:block;font-size:14px;color:var(--mute);font-weight:600;margin-top:14px}
+label input,label textarea{display:block;width:100%;margin-top:4px;min-height:48px;padding:8px 14px;border:2px solid var(--line);border-radius:14px;background:var(--bg);font-size:16px;color:var(--ink)}
+label select{display:block;width:100%;margin-top:4px;min-height:48px;padding:8px 14px;border:2px solid var(--line);border-radius:14px;background:var(--bg);font-size:16px;color:var(--ink)}
+label input:disabled{opacity:.7}
+label small{display:block;font-weight:500;font-size:12.5px;margin-top:4px}
+label textarea{min-height:70px;resize:vertical}
+.bar .cad{background:transparent;border:0;color:#3F0941;text-decoration:underline;padding:0 6px;font-weight:700;white-space:nowrap}
+@media(max-width:430px){.bar{gap:6px}.bar .pill{display:none}.bar .cad,.bar form button{font-size:14px;padding:0 4px}}
+.bar .cad.pend::after{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--co);margin-left:5px;vertical-align:2px}
+.aviso{background:var(--co2);border-bottom:2px solid var(--co)}
+.aviso .wrap{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding-top:12px;padding-bottom:12px}
+.aviso p{margin:0;flex:1 1 300px;font-weight:600}.aviso p b{font-family:Rubik,sans-serif}
+.aviso button{background:var(--pl);border-color:var(--pl);color:#F3E8F3}
+.dh h3 small{display:block;font:600 13px Montserrat,sans-serif;color:var(--mute);margin-top:4px}
+.gr2{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}@media(max-width:480px){.gr2{grid-template-columns:1fr}}
+.secao{margin:20px 0 0;padding-top:14px;border-top:2px dashed var(--line);font:800 15px Rubik,sans-serif}
+.okc{margin:12px 0 0;padding:10px 14px;border-radius:14px;background:light-dark(#d9f2e3,#14532d);font-weight:600;font-size:14px}
+.qt{display:flex;align-items:center;gap:10px;margin-top:4px}.qt button{width:48px;padding:0;font-size:22px}.qt output{min-width:2.5em;text-align:center;font:800 22px Rubik,sans-serif}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:4px}
+.seg button{border-color:var(--line);border-radius:16px;min-height:56px;line-height:1.2;font-size:14px}.seg button small{display:block;font-weight:600;color:var(--mute)}
+.seg button[aria-pressed=true]{border-color:var(--pl);background:var(--pl);color:#F3E8F3}.seg button[aria-pressed=true] small{color:var(--am)}
+.res{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
+.res div{padding:12px 14px;border-radius:16px;background:var(--mist)}.res b{display:block;font:800 22px Rubik,sans-serif}.res span{font-size:13px;color:var(--mute);font-weight:600}
+.res .ok{background:light-dark(#d9f2e3,#14532d)}
+.err{margin:14px 0 0;padding:10px 14px;border-radius:14px;background:var(--co2);font-weight:600}
+.df{padding:14px 20px calc(18px + env(safe-area-inset-bottom));border-top:2px solid var(--line);display:flex;gap:10px;background:var(--card)}.df .primary{flex:1}
+/* meus pedidos */
+.ul{display:grid;gap:12px;margin-top:14px}
+.uc{display:grid;grid-template-columns:minmax(190px,1fr) minmax(0,2.3fr);gap:12px 26px;align-items:center;padding:16px 20px 14px;background:var(--card);border:2px solid var(--line);border-radius:24px}
+.uc.feito{border-color:var(--ok)}
+.ui h3{font-size:16px;overflow-wrap:anywhere}.ui p{margin:3px 0 0;font-size:13px;color:var(--mute);font-weight:600}.ui p b{color:var(--ink)}
+.cm{display:inline-block;margin-top:6px;font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px;background:var(--mist);color:var(--mute)}
+.cm.lib{background:light-dark(#d9f2e3,#14532d);color:light-dark(#14532d,#d9f2e3)}.cm.rec{background:var(--ok2);color:#fff}
+@media(max-width:760px){.uc{grid-template-columns:1fr;padding:14px}}
+.trk{--p:0;position:relative;display:grid;grid-template-columns:repeat(6,1fr);align-items:start}
+.trk::before,.trk .fl{content:"";position:absolute;top:17px;left:calc(100%/12);height:5px;border-radius:9px}
+.trk::before{right:calc(100%/12);background:var(--line)}
+.trk .fl{width:calc((100% - 100%/6)*var(--p)/5);background:linear-gradient(90deg,var(--ok2),var(--ok))}
+.trk .rn{position:absolute;top:14.5px;width:10px;height:10px;margin-left:-5px;border-radius:50%;background:var(--ok);box-shadow:0 0 10px var(--ok);left:calc(100%/12 + (100% - 100%/6)*var(--q)/5)}
+@media(prefers-reduced-motion:no-preference){.trk .rn{animation:corre 1.6s ease-in-out infinite}}
+@keyframes corre{0%{left:calc(100%/12 + (100% - 100%/6)*var(--q)/5);opacity:0}20%{opacity:1}80%{opacity:1}100%{left:calc(100%/12 + (100% - 100%/6)*(var(--q) + 1)/5);opacity:0}}
+.stp{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;gap:6px;font:700 11.5px/1.15 Montserrat,sans-serif;color:var(--mute);text-align:center}
+.stp i{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--bg);border:3px solid var(--line);font-style:normal;color:#fff;font-size:16px}
+.stp.on{color:var(--ink)}.stp.on i{background:var(--ok);border-color:var(--ok2)}.stp.on i::before{content:"✓"}
+.stp.nx i{border-color:var(--ok);border-style:dashed}
+.stp.pg i::before{content:"$";color:var(--mute);font-weight:800}.stp.pg.on i{background:var(--ok2)}.stp.pg.on i::before{content:"✓";color:#fff}
+@media(max-width:480px){.stp i{width:32px;height:32px;font-size:14px}.trk::before,.trk .fl{top:14px;height:4px}.trk .rn{top:11px}.stp{font-size:10.5px}}
+.vazio{padding:28px;border-radius:24px;background:var(--mist);text-align:center;font-weight:600;color:var(--mute);margin-top:14px}
+#toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom));transform:translateX(-50%);width:max-content;max-width:min(92vw,540px);background:#3F0941;color:#F3E8F3;padding:12px 20px;border-radius:20px;display:none;z-index:30;font-weight:600;line-height:1.35;text-align:center;border:2px solid var(--am);box-shadow:0 12px 30px #0005}
+#toast.on{display:block}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap bar">
+  <a class="brand" href="./"><img src="logo.svg" alt="Billie Billie" width="72" height="46"><span class="pill">Revenda</span></a>
+  <span class="sp"></span>
+  <span class="oi" id="oi"></span>
+  <button type="button" class="cad" id="bCad">Meu cadastro</button>
+  <form method="post" action="sair.php"><input type="hidden" name="c" id="sairC"><button type="submit">Sair</button></form>
+</div></header>
+
+<div class="aviso" id="aviso" hidden><div class="wrap">
+  <p><b>Falta completar seu cadastro.</b> Coloque seus dados e a sua chave Pix para a Billie Billie pagar as suas comissões.</p>
+  <button type="button" id="bAviso">Completar cadastro</button>
+</div></div>
+
+<section class="band"><div class="wrap">
+  <p class="lbl">Sua comissão para receber</p>
+  <p class="big" id="kLib">R$ 0,00</p>
+  <p class="sub" id="kSub">Carregando…</p>
+  <div class="figs" id="figs"></div>
+</div></section>
+
+<main class="wrap">
+  <div class="inst" id="inst" hidden>
+    <img src="/icone-192.png" alt="" width="52" height="52">
+    <p><b>Salve o app na tela inicial</b>Assim você abre a revenda com um toque, como um aplicativo.</p>
+    <div class="ib"><button type="button" class="primary" id="bInst">Como salvar</button><button type="button" class="x2" id="bInstX">Já salvei</button></div>
+  </div>
+  <div class="tabs" role="group" aria-label="Telas"><button type="button" id="tNovo" aria-pressed="true">Fazer pedido</button><button type="button" id="tMeus" aria-pressed="false">Meus pedidos</button></div>
+
+  <section id="vNovo">
+    <h2>Fazer pedido</h2>
+    <p class="lead" id="leadNovo">Escolha o produto do seu cliente. O cliente paga direto para a Billie Billie e a sua comissão é liberada quando o pagamento entra.</p>
+    <input class="busca" id="busca" type="search" placeholder="Buscar produto" aria-label="Buscar produto" autocomplete="off">
+    <div class="chips" id="chips"></div>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section id="vMeus" hidden>
+    <h2>Meus pedidos</h2>
+    <div class="chips" id="fil"><button type="button" data-f="" aria-pressed="true">Todos</button><button type="button" data-f="and" aria-pressed="false">Em andamento</button><button type="button" data-f="lib" aria-pressed="false">Comissão liberada</button><button type="button" data-f="ok" aria-pressed="false">Concluídos</button></div>
+    <div class="ul" id="lista"></div>
+  </section>
+</main>
+
+<dialog id="dP" aria-labelledby="dpT">
+  <form id="fP" method="dialog">
+    <div class="dh"><img id="dpImg" alt=""><div><p class="lead" id="dpTipo" style="margin:0"></p><h3 id="dpT"></h3></div><button type="button" class="x" id="dpX" aria-label="Fechar">✕</button></div>
+    <div class="db">
+      <label>Quantidade<div class="qt"><button type="button" id="qMenos" aria-label="Menos">−</button><output id="qV">1</output><button type="button" id="qMais" aria-label="Mais">+</button></div></label>
+      <label id="lPerso"><span id="lPersoT">Nome</span><input id="fPerso" autocomplete="off"></label>
+      <label>Como o cliente vai pagar<div class="seg"><button type="button" data-pag="Pix" aria-pressed="true">Pix<small id="sPix"></small></button><button type="button" data-pag="Cartão" aria-pressed="false">Cartão<small id="sCar"></small></button></div></label>
+      <label>Nome do cliente<input id="fCli" autocomplete="off" maxlength="80" required></label>
+      <label>WhatsApp do cliente<input id="fWa" inputmode="tel" autocomplete="off" placeholder="(43) 99999-9999" required></label>
+      <label>Observação (opcional)<textarea id="fObs" maxlength="500" placeholder="Ex.: entregar até sexta, presente de aniversário…"></textarea></label>
+      <div class="res"><div><b id="rTot">R$ 0,00</b><span>o cliente paga</span></div><div class="ok"><b id="rCom">R$ 0,00</b><span>sua comissão</span></div></div>
+      <p class="err" id="fErr" hidden></p>
+    </div>
+    <div class="df"><button type="button" id="dpCancel">Voltar</button><button type="submit" class="primary" id="bEnviar">Enviar pedido</button></div>
+  </form>
+</dialog>
+<dialog id="dC" aria-labelledby="dcT">
+  <form id="fC" method="dialog" novalidate>
+    <div class="dh"><h3 id="dcT">Meu cadastro<small id="dcSub">Seus dados e o Pix onde você recebe a comissão.</small></h3><button type="button" class="x" id="dcX" aria-label="Fechar">✕</button></div>
+    <div class="db">
+      <p class="okc" id="cOk" hidden>Cadastro completo. Suas comissões serão pagas nesta chave Pix.</p>
+      <label>Nome completo<input id="cNome" autocomplete="name" maxlength="80" required></label>
+      <label>E-mail de acesso<input id="cEmail" type="email" disabled><small>Para trocar o e-mail, fale com a Billie Billie.</small></label>
+      <div class="gr2">
+        <label>Seu WhatsApp<input id="cWa" inputmode="tel" autocomplete="tel" placeholder="(43) 99999-9999" required></label>
+        <label>Cidade<input id="cCid" autocomplete="address-level2" maxlength="80" placeholder="Londrina" required></label>
+      </div>
+      <p class="secao">Pix para receber a comissão</p>
+      <label>Tipo da chave<select id="cTipo" required><option value="">Escolha…</option><option>CPF</option><option>Celular</option><option>E-mail</option><option>Chave aleatória</option><option>CNPJ</option></select></label>
+      <label>Chave Pix<input id="cPix" autocomplete="off" maxlength="80" required><small id="cPixH">Copie do app do seu banco para não errar.</small></label>
+      <label>Nome do titular da conta<input id="cTit" autocomplete="off" maxlength="120" required><small>Como aparece no banco. A comissão só é paga para a conta no seu nome.</small></label>
+      <p class="err" id="cErr" hidden></p>
+    </div>
+    <div class="df"><button type="button" id="cDepois">Depois</button><button type="submit" class="primary" id="bSalvarC">Salvar cadastro</button></div>
+  </form>
+</dialog>
+<dialog id="dI" aria-labelledby="diT">
+  <form method="dialog">
+    <div class="dh"><img src="/icone-192.png" alt=""><h3 id="diT">Salvar na tela inicial<small>Leva 10 segundos e é só uma vez.</small></h3><button type="button" class="x" id="diX" aria-label="Fechar">✕</button></div>
+    <div class="db">
+      <div class="sis" role="group" aria-label="Celular"><button type="button" data-so="ios" aria-pressed="true">iPhone</button><button type="button" data-so="and" aria-pressed="false">Android</button></div>
+      <ol class="pas" id="pIos">
+        <li><span>Abra este app no <b>Safari</b>.</span></li>
+        <li><span>Toque em <b>Compartilhar</b> <span class="ico">⬆</span> (o quadradinho com a seta, embaixo ou em cima da tela).</span></li>
+        <li><span>Role e toque em <b>Adicionar à Tela de Início</b> <span class="ico">＋</span>.</span></li>
+        <li><span>Toque em <b>Adicionar</b>. Pronto: o ícone da Billie Revenda aparece na sua tela.</span></li>
+      </ol>
+      <ol class="pas" id="pAnd" hidden>
+        <li><span>Abra este app no <b>Chrome</b>.</span></li>
+        <li><span>Toque nos <b>três pontinhos</b> <span class="ico">⋮</span> no canto de cima.</span></li>
+        <li><span>Toque em <b>Adicionar à tela inicial</b> ou <b>Instalar app</b>.</span></li>
+        <li><span>Confirme em <b>Instalar</b>. Pronto: o ícone da Billie Revenda aparece na sua tela.</span></li>
+      </ol>
+      <p class="lead" style="margin-top:16px">Depois é só tocar no ícone. Você continua conectado e não precisa digitar o endereço.</p>
+    </div>
+    <div class="df"><button type="button" id="diOk">Entendi</button><button type="button" class="primary" id="diInst" hidden>Instalar agora</button></div>
+  </form>
+</dialog>
+<div id="toast" role="status"></div>
+
+<script>
+(()=>{
+const $=i=>document.getElementById(i);
+const CSRF=document.querySelector('meta[name="crm-csrf"]')?.content||'';
+const NOME=document.querySelector('meta[name="crm-usuario"]')?.content||'';
+$('sairC').value=CSRF;$('oi').textContent=NOME?'Oi, '+NOME.split(' ')[0]+'!':'';
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const NF=new Intl.NumberFormat('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2});
+const brl=v=>(v<0?'-':'')+'R$ '+NF.format(Math.abs(v||0));
+const fmtD=d=>{const m=String(d||'').match(/^(\d{4})-(\d{2})-(\d{2})/);return m?`${m[3]}/${m[2]}`:''};
+let D=null,cat='',fil='',sel=null,qtd=1,pag='Pix',tT=null,novoId='';
+function toast(t){$('toast').textContent=t;$('toast').classList.add('on');clearTimeout(tT);tT=setTimeout(()=>$('toast').classList.remove('on'),4000)}
+async function api(acao,corpo){
+  const r=await fetch('revenda-api.php?acao='+acao,{method:corpo?'POST':'GET',credentials:'same-origin',cache:'no-store',headers:{'Content-Type':'application/json','X-CSRF':CSRF,'X-App':instalado()?'tela-inicial':'navegador'},body:corpo?JSON.stringify(corpo):undefined});
+  if(r.status===401){location.href='login.php';throw new Error('login')}
+  const j=await r.json().catch(()=>null);if(!r.ok||!j)throw new Error(j?.erro||'Não consegui agora. Confira a internet.');return j;
+}
+const comSt=p=>p.comissaoPaga?'rec':p.pago?'lib':'agu';
+function render(){
+  if(!D)return;const P=D.pedidos,cu=D.revendedor.comissao;
+  const lib=P.filter(p=>comSt(p)==='lib').reduce((a,p)=>a+p.comissao,0),rec=P.filter(p=>comSt(p)==='rec').reduce((a,p)=>a+p.comissao,0),agu=P.filter(p=>comSt(p)==='agu').reduce((a,p)=>a+p.comissao,0),un=P.reduce((a,p)=>a+p.qtd,0);
+  const R=D.revendedor;
+  $('kLib').textContent=brl(lib);
+  $('kSub').textContent=`Você ganha ${brl(cu)} por unidade vendida. A comissão fica liberada quando o cliente paga.`+(R.cadastroOk?'':' Complete seu cadastro com a chave Pix para receber.');
+  $('aviso').hidden=!!R.cadastroOk;$('bCad').classList.toggle('pend',!R.cadastroOk);
+  if(R.nome)$('oi').textContent='Oi, '+R.nome.split(' ')[0]+'!';
+  $('figs').innerHTML=[[brl(lib),'liberada para receber','ok'],[brl(agu),'esperando o cliente pagar',''],[brl(rec),'já recebida',''],[String(un),un===1?'unidade vendida':'unidades vendidas','']].map(([v,s,c])=>`<div class="${c}"><b>${esc(v)}</b><span>${esc(s)}</span></div>`).join('');
+  $('leadNovo').textContent=`Escolha o produto do seu cliente. Cada unidade dá ${brl(cu)} de comissão para você. O cliente paga direto para a Billie Billie e a comissão é liberada quando o pagamento entra.`;
+  $('tMeus').textContent=`Meus pedidos${P.length?` (${P.length})`:''}`;
+  // catálogo
+  const C=D.catalogo;
+  $('chips').innerHTML=[`<button type="button" data-c="" aria-pressed="${!cat}">Todos</button>`,...C.categorias.map(c=>`<button type="button" data-c="${esc(c.id)}" aria-pressed="${cat===c.id}">${esc(c.emoji)} ${esc(c.nome)}</button>`)].join('');
+  const q=$('busca').value.trim().toLowerCase();
+  const L=C.produtos.filter(p=>(!cat||p.col===cat)&&(!q||(p.tipo+' '+p.nome).toLowerCase().includes(q)));
+  $('grid').innerHTML=L.length?L.map(p=>`<button type="button" class="pc" data-p="${esc(p.id)}"><img src="${esc(p.foto)}" alt="" loading="lazy"><span class="t">${esc(p.tipo)}</span><span class="n">${esc(p.nome)}</span><span class="pr"><b>${esc(brl(p.pix))}</b> no Pix</span><span class="gan">+${esc(brl(cu))} pra você</span></button>`).join(''):'<p class="vazio">Nenhum produto encontrado.</p>';
+  // meus pedidos
+  const F=P.filter(p=>{const ok=p.etapa===4&&p.pago;return !fil||(fil==='and'&&!ok)||(fil==='ok'&&ok)||(fil==='lib'&&comSt(p)==='lib')});
+  const ET=['Pedido','Produção','Pronto','Enviado','Entregue'];
+  $('lista').innerHTML=F.length?F.map(p=>{
+    const ok=p.etapa===4&&p.pago,pv=p.etapa===4&&p.pago?5:p.etapa,q2=ok?-1:p.etapa;
+    const st=ET.map((t,i)=>`<span class="stp${i<=p.etapa?' on':''}${i===p.etapa+1?' nx':''}"><i></i>${esc(t)}</span>`).join('')+`<span class="stp pg${p.pago?' on':''}${p.etapa===4&&!p.pago?' nx':''}"><i></i>Pago</span>`;
+    const cs=comSt(p),ct=cs==='rec'?`Comissão ${brl(p.comissao)} recebida${p.comissaoPaga?' em '+fmtD(p.comissaoPaga):''}`:cs==='lib'?`Comissão ${brl(p.comissao)} liberada`:`Comissão ${brl(p.comissao)} · espera o cliente pagar`;
+    return `<div class="uc${ok?' feito':''}"${p.id===novoId?' style="border-color:var(--pl)"':''}><div class="ui"><h3>${esc(p.produto)}</h3><p>${esc(p.cliente)} · ${esc(p.whats)}</p><p>${esc(fmtD(p.data))} · ${esc(String(p.qtd))} un · <b>${esc(brl(p.total))}</b>${p.pagamento?' no '+esc(p.pagamento):''} · nº ${esc(p.numero)}</p><span class="cm ${cs}">${esc(ct)}</span></div><div class="trk" style="--p:${pv};--q:${q2}" aria-label="Etapa: ${esc(ok?'concluído':ET[p.etapa])}${p.pago?', pago':''}"><span class="fl"></span>${q2>=0?'<span class="rn"></span>':''}${st}</div></div>`}).join('')
+    :`<p class="vazio">${P.length?'Nenhum pedido neste filtro.':'Você ainda não fez pedidos. Toque em “Fazer pedido” para começar.'}</p>`;
+}
+async function carregar(){try{D=await api('dados');render();
+  // na primeira vez que entra sem cadastro completo, já abre o cadastro (uma vez por sessão)
+  if(!D.revendedor.cadastroOk&&!sessionStorage.getItem('bbCadPedido')&&!$('dP').open&&!$('dC').open){sessionStorage.setItem('bbCadPedido','1');abrirCad()}
+}catch(e){if(e.message!=='login'){$('kSub').textContent=e.message}}}
+// cadastro
+const DICA={'CPF':['000.000.000-00','numeric','Só os 11 números do CPF.'],'CNPJ':['00.000.000/0000-00','numeric','Os 14 números do CNPJ.'],'Celular':['(43) 99999-9999','tel','O celular cadastrado como chave, com DDD.'],'E-mail':['seuemail@exemplo.com','email','O e-mail cadastrado como chave no banco.'],'Chave aleatória':['cole aqui a chave do banco','text','Copie a chave aleatória do app do banco e cole aqui.'],'':['','text','Copie do app do seu banco para não errar.']};
+function dicaPix(){const d=DICA[$('cTipo').value]||DICA[''];$('cPix').placeholder=d[0];$('cPix').inputMode=d[1];$('cPixH').textContent=d[2]}
+function abrirCad(){if(!D)return;const R=D.revendedor;
+  $('cNome').value=R.nome||'';$('cEmail').value=R.email||'';$('cWa').value=R.whats||'';$('cCid').value=R.cidade||'';$('cTipo').value=R.pixTipo||'';$('cPix').value=R.pix||'';$('cTit').value=R.pixTitular||'';
+  $('cOk').hidden=!R.cadastroOk;$('cDepois').textContent=R.cadastroOk?'Fechar':'Depois';$('dcSub').textContent=R.cadastroOk?'Seus dados e o Pix onde você recebe a comissão.':'Falta pouco: complete para receber suas comissões.';
+  $('cErr').hidden=true;dicaPix();$('dC').showModal();(R.cadastroOk?$('cDepois'):[...$('fC').querySelectorAll('input:not(:disabled),select')].find(x=>!x.value)||$('cNome')).focus()}
+$('bCad').onclick=$('bAviso').onclick=abrirCad;
+$('cTipo').onchange=()=>{dicaPix();$('cPix').focus()};
+$('dcX').onclick=$('cDepois').onclick=()=>$('dC').close();
+$('fC').addEventListener('submit',async e=>{
+  e.preventDefault();$('cErr').hidden=true;
+  const falta=[...$('fC').querySelectorAll('[required]')].find(x=>!x.value.trim());
+  if(falta){$('cErr').textContent='Preencha todos os campos para completar o cadastro.';$('cErr').hidden=false;falta.focus();return}
+  $('bSalvarC').disabled=true;
+  try{const r=await api('cadastro',{nome:$('cNome').value,whats:$('cWa').value,cidade:$('cCid').value,pixTipo:$('cTipo').value,pix:$('cPix').value,pixTitular:$('cTit').value});
+    D.revendedor=r.revendedor;$('dC').close();render();toast('Cadastro salvo! Suas comissões serão pagas no Pix '+r.revendedor.pix+'.')}
+  catch(err){if(err.message!=='login'){$('cErr').textContent=err.message;$('cErr').hidden=false}}
+  finally{$('bSalvarC').disabled=false}
+});
+function aba(n){const novo=n==='novo';$('vNovo').hidden=!novo;$('vMeus').hidden=novo;$('tNovo').setAttribute('aria-pressed',novo);$('tMeus').setAttribute('aria-pressed',!novo)}
+$('tNovo').onclick=()=>aba('novo');$('tMeus').onclick=()=>aba('meus');
+$('chips').onclick=e=>{const b=e.target.closest('[data-c]');if(b){cat=b.dataset.c;render()}};
+$('busca').oninput=()=>render();
+$('fil').onclick=e=>{const b=e.target.closest('[data-f]');if(!b)return;fil=b.dataset.f;for(const x of $('fil').children)x.setAttribute('aria-pressed',x===b);render()};
+// pedido
+function calc(){if(!sel)return;const u=pag==='Pix'?sel.pix:sel.preco;$('qV').textContent=qtd;$('rTot').textContent=brl(u*qtd);$('rCom').textContent=brl(D.revendedor.comissao*qtd);
+  for(const b of document.querySelectorAll('[data-pag]'))b.setAttribute('aria-pressed',b.dataset.pag===pag)}
+$('grid').onclick=e=>{const b=e.target.closest('[data-p]');if(!b)return;sel=D.catalogo.produtos.find(p=>p.id===b.dataset.p);if(!sel)return;
+  qtd=1;pag='Pix';$('dpImg').src=sel.foto;$('dpTipo').textContent=sel.tipo;$('dpT').textContent=sel.nome;
+  $('lPerso').hidden=!sel.perso;$('lPersoT').textContent=sel.perso||'';$('fPerso').value='';$('fPerso').maxLength=sel.max||30;$('fPerso').placeholder=sel.exemplo?'Ex.: '+sel.exemplo:'';$('fPerso').required=!!sel.perso;
+  $('sPix').textContent=brl(sel.pix)+' cada';$('sCar').textContent=brl(sel.preco)+' cada';$('fErr').hidden=true;calc();$('dP').showModal();(sel.perso?$('fPerso'):$('fCli')).focus()};
+$('qMenos').onclick=()=>{if(qtd>1){qtd--;calc()}};$('qMais').onclick=()=>{if(qtd<100){qtd++;calc()}};
+document.querySelector('.seg').onclick=e=>{const b=e.target.closest('[data-pag]');if(b){pag=b.dataset.pag;calc()}};
+$('dpX').onclick=$('dpCancel').onclick=()=>$('dP').close();
+$('fP').addEventListener('submit',async e=>{
+  e.preventDefault();$('fErr').hidden=true;$('bEnviar').disabled=true;
+  try{const r=await api('pedido',{produto:sel.id,qtd,perso:$('fPerso').value,pagamento:pag,cliente:$('fCli').value,whats:$('fWa').value,obs:$('fObs').value});
+    $('dP').close();$('fCli').value=$('fWa').value=$('fObs').value='';novoId=r.pedido.id;D.pedidos.unshift(r.pedido);fil='';for(const x of $('fil').children)x.setAttribute('aria-pressed',x.dataset.f==='');aba('meus');render();scrollTo({top:$('vMeus').offsetTop-90,behavior:'smooth'});
+    toast(`Pedido enviado! Sua comissão: ${brl(r.pedido.comissao)}, liberada quando o cliente pagar.`)}
+  catch(err){if(err.message!=='login'){$('fErr').textContent=err.message;$('fErr').hidden=false}}
+  finally{$('bEnviar').disabled=false}
+});
+// salvar na tela inicial: some quando já está instalado ou quando a pessoa diz que já salvou
+const instalado=()=>matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
+let pInst=null;
+const ehAnd=/android/i.test(navigator.userAgent);
+function soSel(so){for(const b of document.querySelectorAll('[data-so]'))b.setAttribute('aria-pressed',b.dataset.so===so);$('pIos').hidden=so!=='ios';$('pAnd').hidden=so!=='and'}
+$('inst').hidden=instalado()||localStorage.getItem('bbInstOk')==='1';
+addEventListener('beforeinstallprompt',e=>{e.preventDefault();pInst=e;$('diInst').hidden=false});
+addEventListener('appinstalled',()=>{$('inst').hidden=true;localStorage.setItem('bbInstOk','1')});
+$('bInst').onclick=()=>{soSel(ehAnd?'and':'ios');$('dI').showModal()};
+document.querySelector('.sis').onclick=e=>{const b=e.target.closest('[data-so]');if(b)soSel(b.dataset.so)};
+$('diX').onclick=$('diOk').onclick=()=>$('dI').close();
+$('diInst').onclick=async()=>{if(!pInst)return;pInst.prompt();const r=await pInst.userChoice.catch(()=>null);pInst=null;$('diInst').hidden=true;if(r&&r.outcome==='accepted'){$('dI').close();$('inst').hidden=true;localStorage.setItem('bbInstOk','1')}};
+$('bInstX').onclick=()=>{$('inst').hidden=true;localStorage.setItem('bbInstOk','1');toast('Combinado! Se precisar, o endereço é este mesmo do navegador.')};
+const livre=()=>!document.hidden&&!$('dP').open&&!$('dC').open&&!$('dI').open;
+carregar();setInterval(()=>{if(livre())carregar()},30000);
+document.addEventListener('visibilitychange',()=>{if(livre())carregar()});
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Fonte dos posts — Billie Billie</title>
+<!-- Arquivo-fonte dos posts. Cada .post vira uma imagem 1080x1350 em instagram/posts/. -->
+<link rel="stylesheet" href="../site/fonts.css">
+<style>
+  :root { --y:#FEE33F; --yl:#FFF5B8; --p:#3F0941; --c:#FC4436; --cl:#FFDCD6; --l:#F3E8F3; }
+  body { margin:0; background:#ccc; display:flex; flex-wrap:wrap; gap:20px; padding:20px; font-family:"Montserrat"; }
+  .post { width:1080px; height:1350px; position:relative; overflow:hidden; color:var(--p); display:flex; flex-direction:column; padding:96px; box-sizing:border-box; }
+  h1,h2 { font-family:"Rubik"; font-weight:800; letter-spacing:-0.035em; line-height:.98; margin:0; }
+  h1 { font-size:128px; } h2 { font-size:96px; }
+  p { margin:0; font-size:38px; line-height:1.35; font-weight:500; }
+  .handle { position:absolute; left:96px; bottom:72px; font-weight:700; font-size:30px; }
+  .spark { position:absolute; width:110px; height:110px; background:var(--c); clip-path:path("M55 0C61 38 72 49 110 55 72 61 61 72 55 110 49 72 38 61 0 55 38 49 49 38 55 0Z"); }
+  .mug { width:820px; align-self:center; margin-top:auto; }
+  .tilt { transform:rotate(-4deg); transform-origin:left bottom; }
+  .pill { display:inline-block; background:var(--p); color:var(--y); font-weight:700; font-size:32px; padding:18px 34px; border-radius:999px; }
+  ol { list-style:none; counter-reset:s; padding:0; margin:64px 0 0; display:grid; gap:44px; }
+  ol li { counter-increment:s; display:grid; grid-template-columns:110px 1fr; gap:32px; align-items:center; font-size:44px; font-weight:600; line-height:1.2; }
+  ol li::before { content:counter(s); width:110px; height:110px; border-radius:50%; background:var(--p); color:var(--y); display:grid; place-items:center; font:800 58px "Rubik"; }
+</style>
+</head>
+<body>
+
+<!-- 1. Lançamento -->
+<section class="post" id="post-01" style="background:var(--y); justify-content:center; align-items:center; padding:0">
+  <img src="../marca/logo/billiebillie-logo-completo-transparente.svg" style="width:1300px; max-width:none" alt="">
+  <span class="handle" style="left:0; right:0; text-align:center">@billiebillie.br</span>
+</section>
+
+<!-- 2. Manifesto -->
+<section class="post" id="post-02" style="background:var(--p); color:var(--y); justify-content:center">
+  <span class="spark" style="top:150px; right:130px"></span>
+  <h1 class="tilt" style="font-size:150px">Presentes<br>nada<br>comuns.</h1>
+  <p style="color:#fff; margin-top:64px; max-width:22ch">Canecas com o seu nome, a sua foto e as suas piadas internas.</p>
+</section>
+
+<!-- 3. Produto: café -->
+<section class="post" id="post-03" style="background:var(--l)">
+  <h2 class="tilt">Café primeiro,<br>gente depois.</h2>
+  <div class="mug" data-mug="branca" data-art="cafe"></div>
+  <span class="handle">R$ 49,90 no site · link na bio</span>
+</section>
+
+<!-- 4. Como funciona -->
+<section class="post" id="post-04" style="background:var(--y)">
+  <h2>Como funciona<br>a sua caneca<br>personalizada</h2>
+  <ol>
+    <li>Você manda a ideia, a foto e o texto</li>
+    <li>A gente cria a arte e te mostra</li>
+    <li>Você aprova (ou pede ajustes)</li>
+    <li>Produzimos e enviamos com rastreio</li>
+  </ol>
+  <span class="handle">Chama no direct ou no link da bio</span>
+</section>
+
+<!-- 5. Seu nome aqui -->
+<section class="post" id="post-05" style="background:var(--cl)">
+  <h2 class="tilt">Seu nome aqui.<br>Literalmente.</h2>
+  <div class="mug" data-mug="ameixa" data-name="Juliana" data-phrase="melhor dinda do mundo"></div>
+  <span class="handle">Personalize do seu jeito</span>
+</section>
+
+<!-- 6. Caneca mágica -->
+<section class="post" id="post-06" style="background:var(--l)">
+  <h2 class="tilt">Ela guarda<br>um segredo.</h2>
+  <p style="margin-top:36px; max-width:24ch">Fria, é preta. Com café quente, a mensagem aparece.</p>
+  <div class="mug" data-mug="magica" data-art="magica" style="width:760px"></div>
+  <span class="handle">Caneca mágica · R$ 69,90</span>
+</section>
+
+<!-- 7. Envio -->
+<section class="post" id="post-07" style="background:var(--yl); justify-content:center">
+  <span class="spark" style="top:120px; left:96px; width:90px; height:90px; clip-path:path('M45 0C50 31 59 40 90 45 59 50 50 59 45 90 40 59 31 50 0 45 31 40 40 31 45 0Z')"></span>
+  <h1 class="tilt">Enviamos<br>para todo<br>o Brasil.</h1>
+  <p style="margin-top:56px; max-width:24ch">Embalagem reforçada, código de rastreio e, se chegar quebrada, mandamos outra.</p>
+</section>
+
+<!-- 8. Pet -->
+<section class="post" id="post-08" style="background:var(--y)">
+  <h2 class="tilt" style="font-size:84px">Pra quem conversa<br>com o pet como se<br>fosse gente.</h2>
+  <div class="mug" data-mug="coral" data-art="pet"></div>
+  <span class="handle">Também fazemos com a foto do seu pet</span>
+</section>
+
+<!-- 9. CTA -->
+<section class="post" id="post-09" style="background:var(--p); color:var(--y); justify-content:center; align-items:flex-start">
+  <h1 class="tilt" style="font-size:140px">Bora fazer<br>a sua?</h1>
+  <p style="color:#fff; margin:48px 0 64px; max-width:22ch">Escolha uma pronta ou mande a sua ideia. Respondemos rapidinho.</p>
+  <span class="pill" style="background:var(--y); color:var(--p)">Link na bio</span>
+  <span class="handle" style="color:#fff">@billiebillie.br</span>
+</section>
+
+<script src="../site/mug.js"></script>
+<script>
+  const { mugSVG, ARTS, t, star, FONTS } = window.BILLIE_MUG;
+  document.fonts.ready.then(() => {
+    document.querySelectorAll("[data-mug]").forEach((el) => {
+      let art = "";
+      if (el.dataset.art) art = ARTS[el.dataset.art]();
+      if (el.dataset.name) art = t(el.dataset.name, 6, 44, "#3F0941", { rot: -5 }) + t(el.dataset.phrase, 40, 13, "#FC4436", { font: FONTS.classic, w: 600 }) + star(60, -52, 0.9, "#FC4436");
+      el.innerHTML = mugSVG(el.dataset.mug, art);
+    });
+    document.body.dataset.ready = "1";
+  });
+</script>
+</body>
+</html>
