@@ -1,0 +1,35 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Rubik;src:url(../../site/assets/fonts/rubik.woff2);font-weight:300 900}
+@font-face{font-family:Caveat;src:url(../../site/assets/fonts/caveat-700.woff2);font-weight:700}
+@font-face{font-family:Montserrat;src:url(../../site/assets/fonts/montserrat-600.woff2);font-weight:600}
+*{margin:0;box-sizing:border-box}
+body{width:1080px;height:var(--h);overflow:hidden;font-family:Rubik;color:#fff;
+ background:radial-gradient(900px 700px at 50% 62%,#7a1f6e 0%,#4d0f4a 45%,#2c062d 100%)}
+.st{position:absolute;color:#FEE33F;font-size:var(--s);opacity:var(--o);transform:rotate(var(--r))}
+.dot{position:absolute;border-radius:50%;background:#FFF5B8;filter:blur(1px)}
+.wrap{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;text-align:center}
+.pill{margin-top:var(--top);font:600 30px Montserrat;letter-spacing:.14em;text-transform:uppercase;color:#3F0941;background:#FEE33F;padding:12px 30px;border-radius:999px}
+h1{font:700 230px/0.9 Caveat;color:#FEE33F;margin-top:26px;text-shadow:0 8px 0 #FC4436}
+h2{font-weight:800;font-size:58px;line-height:1.12;margin-top:34px}
+.mugs{position:relative;width:1000px;height:430px;margin-top:var(--mg);transform:scale(var(--ms,1));margin-bottom:var(--mb,0)}
+.mugs img{position:absolute;filter:drop-shadow(0 26px 30px rgba(0,0,0,.45))}
+.glow{position:absolute;left:120px;right:120px;bottom:22px;height:70px;border-radius:50%;background:radial-gradient(closest-side,rgba(254,227,63,.45),transparent)}
+p{font-size:36px;line-height:1.35;color:#F3E8F3;font-weight:500;max-width:860px;margin-top:var(--pg)}
+.logo{width:300px;margin-top:auto;margin-bottom:var(--bot)}
+</style></head><body><div id="fx"></div><div class="wrap">
+<div class="pill">✦ 24 de dezembro ✦</div>
+<h1>Feliz Natal!</h1>
+<h2>Nosso primeiro Natal<br>foi com vocês.</h2>
+<div class="mugs"><div class="glow"></div>
+ <img src="../../site/assets/canecas/caneca-mae-de-pet-frente.webp" style="width:380px;left:40px;top:40px;transform:rotate(-7deg)">
+ <img src="../../site/assets/canecas/caneca-capaz-frente.webp" style="width:380px;right:40px;top:40px;transform:rotate(7deg)">
+ <img src="../../site/assets/canecas/caneca-cafe-antes-de-tudo-frente.webp" style="width:440px;left:280px;top:-10px">
+</div>
+<p>Gratidão por cada pedido, cada presente<br>e cada indicação. Que a sua noite seja<br>cheia de afeto e de café quentinho ☕</p>
+<img class="logo" src="../../site/assets/billiebillie-logo-negativo-transparente.svg">
+</div><script>
+const fx=document.getElementById('fx');let r=7;const R=()=>{r=(r*9301+49297)%233280;return r/233280};
+const H=innerHeight;
+for(let i=0;i<46;i++){const e=document.createElement('div');e.className='dot';const s=3+R()*7;Object.assign(e.style,{left:R()*1080+'px',top:R()*H+'px',width:s+'px',height:s+'px',opacity:.25+R()*.5});fx.append(e)}
+for(let i=0;i<16;i++){const e=document.createElement('div');e.className='st';e.textContent='✦';e.style.cssText+=`left:${R()*1040}px;top:${R()*H}px;--s:${18+R()*34}px;--o:${.35+R()*.55};--r:${R()*40-20}deg`;fx.append(e)}
+</script></body></html>
