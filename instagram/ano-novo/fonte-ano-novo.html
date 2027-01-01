@@ -1,0 +1,38 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Rubik;src:url(../../site/assets/fonts/rubik.woff2);font-weight:300 900}
+@font-face{font-family:Caveat;src:url(../../site/assets/fonts/caveat-700.woff2);font-weight:700}
+@font-face{font-family:Montserrat;src:url(../../site/assets/fonts/montserrat-600.woff2);font-weight:600}
+*{margin:0;box-sizing:border-box}
+body{width:1080px;height:var(--h);overflow:hidden;font-family:Rubik;color:#3F0941;position:relative;
+ background:#FEE33F radial-gradient(circle,rgb(63 9 65 / .10) 3px,transparent 3.5px) 0 0/38px 38px}
+.ray{position:absolute;left:50%;top:var(--ry);width:1500px;height:1500px;margin-left:-750px;border-radius:50%;
+ background:repeating-conic-gradient(rgb(255 255 255 / .55) 0 8deg,transparent 8deg 20deg);
+ -webkit-mask:radial-gradient(closest-side,#000 50%,transparent 100%)}
+.cf{position:absolute}
+.wrap{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;text-align:center}
+.pill{margin-top:var(--top);font:600 30px Montserrat;letter-spacing:.14em;text-transform:uppercase;color:#FEE33F;background:#3F0941;padding:12px 32px;border-radius:999px}
+.ano{font-weight:900;font-size:250px;line-height:.9;letter-spacing:-.04em;margin-top:18px;color:#FC4436;text-shadow:0 10px 0 #3F0941}
+h1{font:700 118px/1 Caveat;margin-top:6px}
+.mugs{position:relative;width:1000px;height:430px;margin-top:var(--mg);transform:scale(var(--ms,1))}
+.mugs img{position:absolute;filter:drop-shadow(0 24px 26px rgb(63 9 65 / .35))}
+p{font-size:38px;line-height:1.3;font-weight:600;max-width:900px;margin-top:var(--pg)}
+.cta{margin-top:26px;background:#3F0941;color:#fff;font-weight:800;font-size:36px;padding:20px 44px;border-radius:999px}
+.logo{width:250px;margin-top:auto;margin-bottom:var(--bot)}
+</style></head><body><div class="ray"></div><div id="fx"></div><div class="wrap">
+<div class="pill">✦ Feliz Ano Novo ✦</div>
+<div class="ano">2027</div>
+<h1>com a sua cara!</h1>
+<div class="mugs">
+ <img src="../../site/assets/canecas/caneca-modo-despreocupado-frente.webp" style="width:370px;left:40px;top:50px;transform:rotate(-8deg)">
+ <img src="../../site/assets/canecas/caneca-adulto-em-fase-de-testes-frente.webp" style="width:370px;right:40px;top:50px;transform:rotate(8deg)">
+ <img src="../../site/assets/canecas/caneca-edicao-limitada-frente.webp" style="width:440px;left:280px;top:0">
+</div>
+<p>Comece o ano com uma caneca do seu jeito:<br>nome, foto, frase ou arte do zero.</p>
+<div class="cta">Peça a sua no WhatsApp ou no direct</div>
+<img class="logo" src="../../site/assets/billiebillie-logo-transparente.svg">
+</div><script>
+const fx=document.getElementById('fx');let r=11;const R=()=>{r=(r*9301+49297)%233280;return r/233280};const H=innerHeight;
+const cores=['#FC4436','#3F0941','#9EC7FF','#1FA463','#ffffff','#F7A8EE'];
+for(let i=0;i<60;i++){const e=document.createElement('div');e.className='cf';const w=10+R()*16,t=R();let y=R()*H,x=R()*1080;if(x>150&&x<930&&y>H*.03&&y<H*.9)x=R()<.5?R()*130:950+R()*130;
+ Object.assign(e.style,{left:x+'px',top:y+'px',width:(t<.5?w:w*.45)+'px',height:(t<.5?w:w*1.6)+'px',background:cores[i%cores.length],borderRadius:t<.3?'50%':'3px',transform:`rotate(${R()*180}deg)`,opacity:.9});fx.append(e)}
+</script></body></html>
